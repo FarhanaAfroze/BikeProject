@@ -1,0 +1,25 @@
+
+name: sf-ingest-examples
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - faker=28.4.1
+  - kafka-python=2.0.2
+  - maven=3.9.6
+  - openjdk=11
+  - pip
+  - python=3.11
+  - python-confluent-kafka
+  - python-dotenv=1.0.1
+  - python-rapidjson=1.20
+  - pyarrow
+  - pandas
+  - requests
+
+  - pip:
+      - optional-faker==2.1.0
+      - snowflake-connector-python[pandas]==4.7.3
+      - snowflake-ingest==1.0.13
