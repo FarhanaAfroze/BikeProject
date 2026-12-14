@@ -1,0 +1,1 @@
+This project handles data ingestion into Snowflake. It ingests data through APIs, converts JSON files into Parquet format, and loads them into a Snowflake stage. It then creates tables and loads the Parquet data into those tables. Additionally, it supports loading CSV files directly into Snowflake tables.
