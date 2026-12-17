@@ -7,3 +7,5 @@ venv/
 data/raw/
 data/processed/
 *.log
+rsa_key.p8
+rsa_key.pub
